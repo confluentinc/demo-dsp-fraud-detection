@@ -49,7 +49,7 @@ Ensure you are using the AWS User so you have access to the resources in Kuberne
 aws sts get-caller-identity --query "Arn" --output text | cut -d'/' -f2
 ```
 
-**Expected Output&&
+**Expected Output:**
 ```admin-user```
 
 

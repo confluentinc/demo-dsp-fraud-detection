@@ -2,7 +2,7 @@
 
 In order for the fully managed Oracle CDC Connector V1 to properly work with the Oracle DB provisioned via Terraform in AWS certain, Oracle DB settings must be configured.
 
-The Oracle DB is configured on a private network within AWS, making it inaccessible from your local machine, and only accessibile from a machine within the private network.
+The Oracle DB is configured on a private network within AWS, making it inaccessible from your local machine, and only accessible from a machine within the private network.
 
 This machine existing within the AWS private network has already been setup by Terraform and can be accessed using `Windows App` application that we downloaded in the [prerequisite software section](#4-windows-jump-server-software-installation).
 
@@ -18,7 +18,7 @@ This machine existing within the AWS private network has already been setup by T
 7. Click the `Add` button in the bottom right of the credentials pop up 
 8. Click the `Add` button in the bottom right of the instance pop up
 9. Click the newly created pop up titled with the `windows_instance_ip`
-10. You will be redirected to a Windows OS for the machine located the AWS Oracle DB network
+10. You will be redirected to a Windows OS for the machine located in the AWS Oracle DB network
 </details>
 
 <details>

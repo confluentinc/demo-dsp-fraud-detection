@@ -33,7 +33,7 @@ Docker is required to build and push images. You can install Docker Desktop for 
       brew install docker
         ```
    2. Option 2 - download from Website
-      1. Vist the [Docker website](https://www.docker.com/products/docker-desktop).
+      1. Visit the [Docker website](https://www.docker.com/products/docker-desktop).
       2. Run the installer and follow the instructions to complete the installation.
 3. Verify the installation by running the following command in the terminal:
    ```bash

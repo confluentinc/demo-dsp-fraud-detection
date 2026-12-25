@@ -9,7 +9,7 @@
 ## Example SQL commands to configure the database
     #   "sqlplus ${var.oracle_db_username}/${var.oracle_db_password}@XE <<EOF",
     #   "CREATE PLUGGABLE DATABASE my_pdb ADMIN USER ${var.oracle_db_username} IDENTIFIED BY pasword FILE_NAME_CONVERT=('/var/oracle/data/', '/var/oracle/data/${var.oracle_db_name}/');",
-    #   "CALTER SYSTEM SET enable_goldengate_replication=TRUE SCOPE=BOTH;",
+    #   "ALTER SYSTEM SET enable_goldengate_replication=TRUE SCOPE=BOTH;",
     #   "SELECT LOG_MODE FROM V$DATABASE;",
     #   "SHUTDOWN IMMEDIATE;",
     #   "STARTUP MOUNT;",

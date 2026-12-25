@@ -93,9 +93,9 @@ docker inspect ${DOCKER_IMAGE_NAME}:${DOCKER_IMAGE_TAG} | grep Architecture
       docker tag ${DOCKER_IMAGE_NAME}:${DOCKER_IMAGE_TAG} ${PUBLIC_DOCKER_IMAGE_URL}
     ```
 
-## Commoon issue
+## Common issue
 
-Cant pull base image
+Can't pull base image
 
 How to fix 
 

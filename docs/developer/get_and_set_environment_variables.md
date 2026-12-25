@@ -141,7 +141,7 @@ This will list all the S3 buckets in your account.
 
 ---
 
-## Step 6: Clear Temporary Credentials
+## Step 7: Clear Temporary Credentials
 
 Once you're done with your tasks, clear the environment variables to avoid unauthorized access:
 
